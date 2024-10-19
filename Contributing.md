@@ -1,8 +1,4 @@
-
-#### 5. Contributing
-
-```markdown
-## Contributing
+### Contributing
 
 Contributions are welcome! To contribute:
 
