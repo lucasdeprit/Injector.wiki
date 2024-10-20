@@ -8,5 +8,5 @@ To add Injector to your project:
 
 1. Open your project in Xcode.
 2. Go to **File > Add Packages**.
-3. Paste the repository URL: `https://github.com/yourusername/Injector.git`
+3. Paste the repository URL: `https://github.com/lucasdeprit/Injector.git`
 4. Select the version you want to use.
